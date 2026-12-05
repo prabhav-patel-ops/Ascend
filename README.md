@@ -1,13 +1,14 @@
 # ASCEND
 
+[Open the public demo](https://prabhav-patel-ops.github.io/Ascend/)
+
 A progression system that builds itself around whatever you are actually working on.
 
-You sign in, answer a handful of questions, and it generates your board: daily quests, the
+Create a profile in your browser, answer a handful of questions, and Ascend generates your board: daily quests, the
 stats they train, deadlines to count down, a training split if you lift, and the numbers that
 climb on their own as you keep clearing them.
 
-Everything is local. There is no server and no account — see *Sign-in* below for exactly what
-that does and does not mean.
+Your board stays in this browser. There is no server, shared account, or cross-device sync.
 
 ---
 
@@ -152,9 +153,3 @@ before adding a lot of them.
   rather than only how it looks, the change belongs somewhere other than `fx.js`.
 
 ---
-
-## Relationship to MONARCH
-
-ASCEND started as a copy of MONARCH (`E:\Monarch`) and shares its engine. MONARCH is a
-single-person build with its owner's routine compiled in; this is the general one. The two are
-separate projects — nothing here writes to `E:\Monarch`.
